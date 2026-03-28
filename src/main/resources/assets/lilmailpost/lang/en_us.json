@@ -1,0 +1,13 @@
+{
+  "itemGroup.lilmailpost": "Example Mod Tab",
+  "block.lilmailpost.example_block": "Example Block",
+  "item.lilmailpost.example_item": "Example Item",
+
+  "lilmailpost.configuration.title": "LilMailPost Configs",
+  "lilmailpost.configuration.section.lilmailpost.common.toml": "LilMailPost Configs",
+  "lilmailpost.configuration.section.lilmailpost.common.toml.title": "LilMailPost Configs",
+  "lilmailpost.configuration.items": "Item List",
+  "lilmailpost.configuration.logDirtBlock": "Log Dirt Block",
+  "lilmailpost.configuration.magicNumberIntroduction": "Magic Number Text",
+  "lilmailpost.configuration.magicNumber": "Magic Number"
+}
